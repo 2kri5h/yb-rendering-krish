@@ -1,7 +1,7 @@
 # Python Dependencies for Yearbook Rendering & Merging Pipeline
 
 # PDF Manipulation
-pypdf>=4.0.0
+pypdf>=4.0.0,<7
 
 # Google Drive Integration
 google-api-python-client>=2.0.0
